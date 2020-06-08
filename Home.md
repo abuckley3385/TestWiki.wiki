@@ -4,4 +4,4 @@ more to come soon
 
 ## Meet the Team
 
-![team](img/teampic.png)
+![team](https://github.com/abuckley3385/TestWiki/blob/master/img/teampic.png)
