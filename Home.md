@@ -4,4 +4,4 @@ more to come soon
 
 ## Meet the Team
 
-![](images/test our team picuture .png)
+![team](img/teampic.png)
