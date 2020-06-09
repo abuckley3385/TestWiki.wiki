@@ -9,4 +9,16 @@ _Optional but would be greatly appreciated:_ Lauren, Patrick, Michael
 * What additional stakeholders should we get in touch with?
 
 ### Notes:
-* 
+* Need full list of apps that exist
+** VetLink, Connect Care Rx App, MyHealtheVet pt. Generated database, Family Health History Survey- Get Care
+* Research Question - vets have used the VA apps.  
+** Track recruit use community care providers- private sector versions of intake forms. 
+* Specialty care is mostly for private practice.
+*  Aricka - mural has questions
+* Mark- Platform- mobile app, add on to existing experience.
+** Hummingbird team building an app. - digital front door responsive mobile app for va.gov - full native app.
+** Office of Connected Care - Get Care (rx tracking & family history) no tie to va.gov - 
+* Tech research- deliver features through multiple channels.
+* Imaging- mobile.va.gov determatology 
+* Researcher
+
