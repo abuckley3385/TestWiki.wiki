@@ -10,18 +10,17 @@ _Optional but would be greatly appreciated:_ Lauren, Patrick, Michael
 
 ### Notes:
 * Need full list of apps that exist
-** VetLink, Connect Care Rx App, MyHealtheVet pt. Generated database, Family Health History Survey- Get Care
+* VetLink, Connect Care Rx App, MyHealtheVet pt. Generated database, Family Health History Survey- Get Care
 * Research Question - vets have used the VA apps.  
-** Track recruit use community care providers- private sector versions of intake forms. 
+* Track recruit use community care providers- private sector versions of intake forms. 
 * Specialty care is mostly for private practice.
-*  Aricka - mural has questions
+* Aricka - mural has questions
 * Mark- Platform- mobile app, add on to existing experience.
-** Hummingbird team building an app. - digital front door responsive mobile app for va.gov - full native app.
-
-*** Hummingbird team should be building the mobile platform, this team should be designing the questionnaire experience that lives on that platform. Right now, however, the Hummingbird team is both building the platform and building experiences on that platform. Might be a good opportunity for us to start building discrete swim lanes around platform vs. experience/products.
-** Office of Connected Care - Get Care (rx tracking & family history) no tie to va.gov - 
+* Hummingbird team building an app. - digital front door responsive mobile app for va.gov - full native app. 
+* Hummingbird team should be building the mobile platform, this team should be designing the questionnaire experience that lives on that platform. Right now, however, the Hummingbird team is both building the platform and building experiences on that platform. Might be a good opportunity for us to start building discrete swim lanes around platform vs. experience/products.
+* Office of Connected Care - Get Care (rx tracking & family history) no tie to va.gov - 
 * Tech research- deliver features through multiple channels.
-* Imaging- mobile.va.gov determatology 
+* Imaging- mobile.va.gov dermatology 
 * Researcher and designer on the stakeholder teams
 
 
