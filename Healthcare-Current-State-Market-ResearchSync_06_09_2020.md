@@ -17,8 +17,11 @@ _Optional but would be greatly appreciated:_ Lauren, Patrick, Michael
 *  Aricka - mural has questions
 * Mark- Platform- mobile app, add on to existing experience.
 ** Hummingbird team building an app. - digital front door responsive mobile app for va.gov - full native app.
+
+*** Hummingbird team should be building the mobile platform, this team should be designing the questionnaire experience that lives on that platform. Right now, however, the Hummingbird team is both building the platform and building experiences on that platform. Might be a good opportunity for us to start building discrete swim lanes around platform vs. experience/products.
 ** Office of Connected Care - Get Care (rx tracking & family history) no tie to va.gov - 
 * Tech research- deliver features through multiple channels.
 * Imaging- mobile.va.gov determatology 
-* Researcher
+* Researcher and designer on the stakeholder teams
+
 
